@@ -15,7 +15,7 @@ func assign_time():
 	if (owner.name == "TrainingLevel"):
 		time = 100000
 	else:
-		pass
+		time = 100
 	#print("Scene: " + str(owner.name) + "Time: " + str(time))
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

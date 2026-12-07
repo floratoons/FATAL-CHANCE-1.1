@@ -402,10 +402,15 @@ func send_damage(amount: int) -> void:
 	else:
 		damaged = true
 		print("damaged: ", damaged)
+		var dmg_tween = get_tree().create_tween()
 		p_1_current_health -= amount
+		dmg_tween.tween_property(health_bar, "value", p_1_current_health, 0.5)
+		#health_bar.set_health(p_1_current_health)
 		Log.print("P2 DMG: ")
 		Log.print(str(amount))
+		#var soul_tween = get_tree().create_tween()
 		soul_meter.value += amount * 2.5
+		#soul_tween.tween_property(soul_meter, "value", soul_juice, 0.5)
 		print("Damage: ", amount)
 		print("p_1current_health: ", + p_1_current_health)
 		#on hit change color for now
@@ -428,7 +433,6 @@ func send_damage(amount: int) -> void:
 		
 		p_2_combo_timer.start()
 	
-	health_bar.set_health(p_1_current_health)
 	await get_tree().create_timer(0.01).timeout
 	life_check()
 

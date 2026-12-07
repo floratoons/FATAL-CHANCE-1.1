@@ -420,11 +420,15 @@ func send_damage(amount: int) -> void:
 		crouching = false
 	else:
 		damaged = true
+		var dmg_tween = get_tree().create_tween()
 		p_2_current_health -= amount
+		dmg_tween.tween_property(health_bar, "value", p_2_current_health, 0.5)
+		#health_bar.set_health(p_2_current_health)
 		Log.print("P1 DMG: ")
 		Log.print(str(amount))
+		#var soul_tween = get_tree().create_tween()
 		soul_meter.value += amount * 2.5
-		
+		#soul_tween.tween_property(soul_meter, "value", amount * 2.5, 0.5)
 		hits_in_a_row += 1
 		if hits_in_a_row == 2:
 			print("hit 2 times")
@@ -447,7 +451,6 @@ func send_damage(amount: int) -> void:
 		await get_tree().create_timer(.5).timeout
 		$player2_LOADEDANIMS/Sprite2D.self_modulate = Color.WHITE
 	
-	health_bar.set_health(p_2_current_health)
 	await get_tree().create_timer(0.01).timeout
 	life_check()
 

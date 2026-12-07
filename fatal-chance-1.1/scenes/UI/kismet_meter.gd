@@ -39,13 +39,13 @@ func _process(delta: float) -> void:
 	
 func meter_active():
 	if can_deplete == true:
-		
 		#need to figure out how to make the meter deplete per second; possibly would need another timer but hopefully no. 
 		#the math below has to happen every second while the timer is running
+		timer.start()
 		#meter.value -= deplete_amt
 		#or
-		#var tween = get_tree().create_tween()
-		#tween.tween_property(self, meter.value, 0, timer.wait_time)
+		var tween = get_tree().create_tween()
+		tween.tween_property(meter, "value", 0, timer.wait_time)
 		#the tween should techincally be a better solution but it is not working currently;
 		print(timer.wait_time)
 	pass
