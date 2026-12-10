@@ -92,7 +92,10 @@ func start_round_intro() -> void:
 func _process(delta: float) -> void:
 	check_health_timer_reset()
 	check_for_slots()
-	check_for_meter()
+	if GlobalData.p1_character == "Kismet":
+		check_for_meter()
+	if GlobalData.p2_character == "Kismet":
+		check_for_meter()
 	#set_cam_pos(delta)
 	
 	if Input.is_action_pressed("pause"):
@@ -282,14 +285,11 @@ func check_for_slots():
 		p_2.can_use_slot = true
 		
 		#get shader set outline on
-<<<<<<< Updated upstream
 		$CanvasLayer/Slots/Slotframe/AnimationPlayer.play("Slot_Active")
-=======
 		$CanvasLayer/Slots/Slotframe.material.get_shader_parameter('Thickness')
 		$CanvasLayer/Slots/Slotframe.material.set_shader_parameter('Thickness', 8.0)
 		#particles emit
 		#apply shake
->>>>>>> Stashed changes
 		
 		#soul_meter_animation_player.play("p2_meter_full")
 		#p_1.soul_meter.get("theme_overrides_styles/fill").bg_color = Color(1.0, 0.929, 0.0, 1.0)
@@ -325,23 +325,25 @@ func check_for_slots():
 		#$CanvasLayer/SoulMeterFullP2.hide()
 
 func check_for_meter():
-	if p_1.char_meter.can_deplete == true and Input.is_action_just_pressed("C_p2"):
-		p_2.kismet_form = true
-		p_2.attacking = true
-		p_2.animation_player.play("StanceSwitch1") 
-		p_2.attack_timer(.75)
-		await get_tree().create_timer(p_1.char_meter.timer.wait_time).timeout
-		#p_2.animation_player.play("StanceSwitch2") 
-		p_2.kismet_form = false
-		
-	if p_2.char_meter.can_deplete == true and Input.is_action_just_pressed("C_p1"):
-		p_1.kismet_form = true
-		p_1.attacking = true
-		p_1.animation_player.play("StanceSwitch1")
-		p_1.attack_timer(.75)
-		await get_tree().create_timer(p_2.char_meter.timer.wait_time).timeout
-		#p_1.animation_player.play("StanceSwitch2")
-		p_1.kismet_form = false
+	if GlobalData.p1_character == "Kismet":
+		if p_1.char_meter.can_deplete == true and Input.is_action_just_pressed("C_p2"):
+			p_2.kismet_form = true
+			p_2.attacking = true
+			p_2.animation_player.play("StanceSwitch1") 
+			p_2.attack_timer(.75)
+			await get_tree().create_timer(p_1.char_meter.timer.wait_time).timeout
+			#p_2.animation_player.play("StanceSwitch2") 
+			p_2.kismet_form = false
+
+	if GlobalData.p2_character == "Kismet":
+		if p_2.char_meter.can_deplete == true and Input.is_action_just_pressed("C_p1"):
+			p_1.kismet_form = true
+			p_1.attacking = true
+			p_1.animation_player.play("StanceSwitch1")
+			p_1.attack_timer(.75)
+			await get_tree().create_timer(p_2.char_meter.timer.wait_time).timeout
+			#p_1.animation_player.play("StanceSwitch2")
+			p_1.kismet_form = false
 
 func sticker_reset():
 	p_1.hits_in_a_row = 0
