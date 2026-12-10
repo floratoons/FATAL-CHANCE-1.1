@@ -1,0 +1,76 @@
+[gd_scene load_steps=6 format=3 uid="uid://dihedvf0wlcej"]
+
+[sub_resource type="Gradient" id="Gradient_63bcq"]
+offsets = PackedFloat32Array(0.0019762847, 1)
+colors = PackedColorArray(7.5406647e-06, 1.2326657, 0.8134363, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_txnwt"]
+gradient = SubResource("Gradient_63bcq")
+
+[sub_resource type="Curve" id="Curve_n0h8b"]
+_data = [Vector2(0, 0.90185827), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_3bt6u"]
+curve = SubResource("Curve_n0h8b")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_mekxj"]
+particle_flag_disable_z = true
+angular_velocity_min = -1.6093254e-05
+angular_velocity_max = -1.6093254e-05
+gravity = Vector3(0, -90, 0)
+scale_min = 0.0
+scale_max = 56.0
+scale_curve = SubResource("CurveTexture_3bt6u")
+color_ramp = SubResource("GradientTexture1D_txnwt")
+turbulence_enabled = true
+turbulence_noise_strength = 20.0
+turbulence_noise_scale = 1.495
+turbulence_noise_speed = Vector3(1.53, 0.5, 1.37)
+
+[node name="PS_CHARGED" type="Node2D"]
+
+[node name="GPUParticles2D3" type="GPUParticles2D" parent="."]
+position = Vector2(0, 36)
+scale = Vector2(0.955, 0.955)
+emitting = false
+amount = 100
+lifetime = 5.56
+speed_scale = 5.19
+process_material = SubResource("ParticleProcessMaterial_mekxj")
+
+[node name="GPUParticles2D8" type="GPUParticles2D" parent="."]
+position = Vector2(-61, 23)
+scale = Vector2(0.955, 0.955)
+emitting = false
+amount = 100
+lifetime = 3.0
+speed_scale = 4.0
+process_material = SubResource("ParticleProcessMaterial_mekxj")
+
+[node name="GPUParticles2D10" type="GPUParticles2D" parent="."]
+position = Vector2(-143, -1)
+scale = Vector2(0.955, 0.955)
+emitting = false
+amount = 100
+lifetime = 3.0
+speed_scale = 4.0
+process_material = SubResource("ParticleProcessMaterial_mekxj")
+
+[node name="GPUParticles2D11" type="GPUParticles2D" parent="."]
+position = Vector2(145, -1)
+scale = Vector2(0.955, 0.955)
+emitting = false
+amount = 100
+lifetime = 3.0
+speed_scale = 4.0
+process_material = SubResource("ParticleProcessMaterial_mekxj")
+
+[node name="GPUParticles2D9" type="GPUParticles2D" parent="."]
+position = Vector2(64, 30)
+scale = Vector2(0.955, 0.955)
+emitting = false
+amount = 100
+lifetime = 3.0
+speed_scale = 4.0
+process_material = SubResource("ParticleProcessMaterial_mekxj")

@@ -1,28 +1,34 @@
-[gd_scene load_steps=37 format=3 uid="uid://b1wj4xrgyncn4"]
+[gd_scene load_steps=44 format=3 uid="uid://b1wj4xrgyncn4"]
 
 [ext_resource type="Texture2D" uid="uid://og3ed0o23si2" path="res://assets/AnathemaSprites/anathema_anim_idleidle.png" id="1_o4y6g"]
-[ext_resource type="Texture2D" uid="uid://5vkcl0colqub" path="res://assets/AnathemaSprites/anathema_animidle.png" id="2_bifba"]
-[ext_resource type="Texture2D" uid="uid://0h41ce17oc86" path="res://assets/AnathemaSprites/anathema_anim_idle2.png" id="2_h3w6u"]
-[ext_resource type="Texture2D" uid="uid://dvrjm77p7stwu" path="res://assets/AnathemaSprites/anathema_anim_A2.png" id="3_47fs5"]
+[ext_resource type="Texture2D" uid="uid://dllcpmwup6gfv" path="res://assets/Animation/Anathema/Anathema_LightAttack_1.PNG" id="2_nx7rl"]
+[ext_resource type="Texture2D" uid="uid://bhmxmlu32ykeo" path="res://assets/Animation/Anathema/Anathema_LightAttack_2.PNG" id="3_a5sh4"]
 [ext_resource type="Script" uid="uid://cdra6accyalp7" path="res://scripts/frame_data.gd" id="3_oltm3"]
-[ext_resource type="Texture2D" uid="uid://c6sev4cwavgds" path="res://assets/AnathemaSprites/anathema_anim_A3.png" id="4_8lmsu"]
-[ext_resource type="Texture2D" uid="uid://7atgq1uucjpk" path="res://assets/AnathemaSprites/anathema_anim_jump2.png" id="4_hg4cn"]
-[ext_resource type="Texture2D" uid="uid://isy33uleaeic" path="res://assets/AnathemaSprites/anathema_anim_A4.png" id="5_nbjmh"]
-[ext_resource type="Texture2D" uid="uid://c8e65ql7fggno" path="res://assets/AnathemaSprites/anathema_anim_jump3.png" id="5_utpdg"]
-[ext_resource type="Texture2D" uid="uid://ddbnurosn2njf" path="res://assets/AnathemaSprites/anathema_anim_jump4.png" id="6_fqky2"]
-[ext_resource type="Texture2D" uid="uid://wto14xbseyfw" path="res://assets/AnathemaSprites/anathema_anim_A5.png" id="6_h3w6u"]
-[ext_resource type="Texture2D" uid="uid://2ci22n83bpyh" path="res://assets/AnathemaSprites/anathema_anim_walk.png" id="7_hsjpj"]
+[ext_resource type="Texture2D" uid="uid://dgptbayf527x5" path="res://assets/Animation/Anathema/Anathema_LightAttack_3.PNG" id="4_1r7p8"]
+[ext_resource type="Texture2D" uid="uid://dbiued2oal8qj" path="res://assets/Animation/Anathema/Anathema_LightAttack_4.PNG" id="5_sxfe4"]
+[ext_resource type="Texture2D" uid="uid://byi5a0r7n4kl5" path="res://assets/Animation/Anathema/Anathema_HeavyAttack_1.PNG" id="6_tr846"]
 [ext_resource type="Texture2D" uid="uid://4uub8x028xqg" path="res://assets/AnathemaSprites/anathema_anim_A1.png" id="7_nx7rl"]
+[ext_resource type="Texture2D" uid="uid://bhcr2pxkx8vx3" path="res://assets/Animation/Anathema/Anathema_HeavyAttack_2.PNG" id="7_pqelk"]
+[ext_resource type="Texture2D" uid="uid://rbowj4lg8cum" path="res://assets/Animation/Anathema/Anathema_HeavyAttack_3.PNG" id="8_6wb0p"]
 [ext_resource type="Texture2D" uid="uid://dfyyyudx1j122" path="res://assets/AnathemaSprites/anathema_anim_B1.png" id="8_a5sh4"]
-[ext_resource type="Texture2D" uid="uid://c45myc7mipfsw" path="res://assets/AnathemaSprites/anathema_anim_walk2.png" id="8_fh72n"]
-[ext_resource type="Texture2D" uid="uid://dg365u4joy1sf" path="res://assets/AnathemaSprites/anathema_anim_idle.png" id="8_h3w6u"]
 [ext_resource type="Texture2D" uid="uid://dbd5xibxfo2o6" path="res://assets/AnathemaSprites/anathema_anim_B2.png" id="9_1r7p8"]
-[ext_resource type="Texture2D" uid="uid://b0q6c8d8fual6" path="res://assets/AnathemaSprites/anathema_anim_walk3.png" id="9_47fs5"]
-[ext_resource type="Texture2D" uid="uid://bstfr26aa5ibd" path="res://assets/AnathemaSprites/anathema_anim_walk4.png" id="10_8lmsu"]
+[ext_resource type="Texture2D" uid="uid://b4cvdi4m3y61p" path="res://assets/Animation/Anathema/Anathema_HeavyAttack_4.PNG" id="9_p3o44"]
+[ext_resource type="Texture2D" uid="uid://bw1hiu6qn648n" path="res://assets/Animation/Anathema/Anathema_HeavyAttack_5.PNG" id="10_jg0ug"]
 [ext_resource type="Texture2D" uid="uid://h1mrf332xkpb" path="res://assets/AnathemaSprites/anathema_anim_B3.png" id="10_sxfe4"]
+[ext_resource type="Texture2D" uid="uid://tf7mquywvkqo" path="res://assets/Animation/Anathema/Anathema_HeavyAttack_6.PNG" id="11_8hd6s"]
 [ext_resource type="Texture2D" uid="uid://jxtxx38nt1f5" path="res://assets/AnathemaSprites/anathema_anim_B4.png" id="11_44d8o"]
-[ext_resource type="Texture2D" uid="uid://xpti0de00pv0" path="res://assets/AnathemaSprites/anathema_anim_walk5.png" id="11_nbjmh"]
-[ext_resource type="Texture2D" uid="uid://bukckjqwsyis8" path="res://assets/AnathemaSprites/anathema_anim_walk6.png" id="12_h3w6u"]
+[ext_resource type="Texture2D" uid="uid://bxgqxvvcmfnsi" path="res://assets/Animation/Anathema/Anathema_Crouch_1.PNG" id="12_a5sh4"]
+[ext_resource type="Texture2D" uid="uid://bcbordoauwhda" path="res://assets/Animation/Anathema/Anathema_Crouch_2.PNG" id="13_1r7p8"]
+[ext_resource type="Texture2D" uid="uid://chhjlu1wqy6jm" path="res://assets/Animation/Anathema/Anathema_Idle_1.PNG" id="13_pi5ai"]
+[ext_resource type="Texture2D" uid="uid://cx15t1j0m76u0" path="res://assets/Animation/Anathema/Anathema_Idle_2.PNG" id="14_nx7rl"]
+[ext_resource type="Texture2D" uid="uid://btsqejg4201b5" path="res://assets/Animation/Anathema/Anathema_Jump_1.PNG" id="16_nx7rl"]
+[ext_resource type="Texture2D" uid="uid://cqchna4b1qrba" path="res://assets/Animation/Anathema/Anathema_Jump_2.PNG" id="17_1r7p8"]
+[ext_resource type="Texture2D" uid="uid://dpxxmuq0n8i2v" path="res://assets/Animation/Anathema/Anathema_Walk_1.PNG" id="17_a5sh4"]
+[ext_resource type="Texture2D" uid="uid://b8tsw7h6wciuc" path="res://assets/Animation/Anathema/Anathema_Walk_2.PNG" id="18_1r7p8"]
+[ext_resource type="Texture2D" uid="uid://gtwl17qj6jd1" path="res://assets/Animation/Anathema/Anathema_Jump_3.PNG" id="18_sxfe4"]
+[ext_resource type="Texture2D" uid="uid://dkfhyfg14lbcq" path="res://assets/Animation/Anathema/Anathema_Walk_3.PNG" id="19_wx7cq"]
+[ext_resource type="Texture2D" uid="uid://obe6c4apm7b0" path="res://assets/Animation/Anathema/Anathema_Walk_4.PNG" id="20_pi5ai"]
+[ext_resource type="Texture2D" uid="uid://b2g4vy0cbnl8b" path="res://assets/Animation/Anathema/Anathema_Damaged.PNG" id="22_44d8o"]
 
 [sub_resource type="Animation" id="Animation_8tls6"]
 resource_name = "A1"
@@ -46,10 +52,10 @@ tracks/1/path = NodePath(".:texture")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 1,
-"values": [ExtResource("2_h3w6u"), ExtResource("3_47fs5"), ExtResource("4_8lmsu"), ExtResource("5_nbjmh"), ExtResource("6_h3w6u")]
+"values": [ExtResource("2_nx7rl"), ExtResource("3_a5sh4"), ExtResource("4_1r7p8"), ExtResource("5_sxfe4")]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
@@ -58,10 +64,10 @@ tracks/2/path = NodePath("FrameData/A1:position")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.49304408),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
-"values": [Vector2(70, 51), Vector2(76.00001, -53.000004), Vector2(74, -71), Vector2(86, -56), Vector2(72, 2)]
+"values": [Vector2(101.235, 137.12), Vector2(76.00001, -53.000004), Vector2(128.025, 9.605), Vector2(120.275, 97.25)]
 }
 tracks/3/type = "value"
 tracks/3/imported = false
@@ -70,15 +76,14 @@ tracks/3/path = NodePath("FrameData/A1:rotation")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.49304408),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
-"values": [-0.6615559, -1.8727168, -2.1739523, -1.9103421, -1.3293104]
+"values": [-1.005309649148734, -1.8727168, -1.5725416560468912, -1.3293104]
 }
 
 [sub_resource type="Animation" id="Animation_h3w6u"]
 resource_name = "B1"
-length = 1.5
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -86,10 +91,10 @@ tracks/0/path = NodePath("FrameData2/B1:disabled")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 1.5),
-"transitions": PackedFloat32Array(1, 1),
+"times": PackedFloat32Array(0, 0.46666667, 0.63025916, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 1,
-"values": [false, true]
+"values": [false, true, false, true]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -98,10 +103,10 @@ tracks/1/path = NodePath("FrameData2/B1:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.59999996, 0.7, 0.79999995, 0.8999999, 0.99999994, 1.0999999),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.23333333, 0.4, 0.47676432, 0.6333333, 0.8232906),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
 "update": 0,
-"values": [Vector2(56, 53), Vector2(63, 27), Vector2(-45.000008, 66), Vector2(-118.999985, -73.000015), Vector2(133.99998, 21.999992), Vector2(79.99999, 13.999995), Vector2(56, 53), Vector2(63, 27), Vector2(-45.000008, 66), Vector2(-118.999985, -73.000015), Vector2(133.99998, 21.999992), Vector2(79.99999, 13.999995)]
+"values": [Vector2(105.355, 138.73), Vector2(-53.36, 143.88), Vector2(-222.235, -132.575), Vector2(-222.235, -132.575), Vector2(170.54, 162.785), Vector2(104.045, 162.785)]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
@@ -110,10 +115,10 @@ tracks/2/path = NodePath("FrameData2/B1:rotation")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.70000005, 0.8, 0.9, 1, 1.1),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.23333333, 0.4, 0.47676432, 0.6333333, 0.8232906),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
 "update": 0,
-"values": [-0.71817625, -1.0850964, -0.36306965, 1.8372625, 5.121446, 5.1745405, -0.71817625, -1.0850964, -0.36306965, 1.8372625, 5.121446, 5.1745405]
+"values": [-0.9320058205649716, -0.10471975511965978, 2.2183134792847934, 2.2183134792847934, -1.0088003076527228, -1.0088003076527228]
 }
 tracks/3/type = "value"
 tracks/3/imported = false
@@ -122,10 +127,22 @@ tracks/3/path = NodePath(".:texture")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.70000005, 0.8, 0.9, 1, 1.1),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.2, 0.36666667, 0.6, 0.7, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
 "update": 1,
-"values": [ExtResource("7_nx7rl"), ExtResource("8_a5sh4"), ExtResource("9_1r7p8"), ExtResource("10_sxfe4"), ExtResource("11_44d8o"), ExtResource("8_a5sh4"), ExtResource("7_nx7rl"), ExtResource("8_a5sh4"), ExtResource("9_1r7p8"), ExtResource("10_sxfe4"), ExtResource("11_44d8o"), ExtResource("8_a5sh4")]
+"values": [ExtResource("6_tr846"), ExtResource("7_pqelk"), ExtResource("8_6wb0p"), ExtResource("9_p3o44"), ExtResource("10_jg0ug"), ExtResource("11_8hd6s")]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("FrameData2/B1:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.595374, 0.6349105, 0.7302634),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1.82, 1.82), Vector2(1.82, 1.82), Vector2(3.58, 3.58), Vector2(1.82, 1.82)]
 }
 
 [sub_resource type="Animation" id="Animation_bifba"]
@@ -213,6 +230,42 @@ tracks/6/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("FrameData3/Jump:disabled")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath(".:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, -36.105)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("FrameData2/B1:scale")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1.82, 1.82)]
 }
 
 [sub_resource type="Animation" id="Animation_nx7rl"]
@@ -380,10 +433,10 @@ tracks/0/path = NodePath(".:texture")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 0.152),
+"transitions": PackedFloat32Array(1, 1),
 "update": 1,
-"values": [ExtResource("4_hg4cn")]
+"values": [ExtResource("12_a5sh4"), ExtResource("13_1r7p8")]
 }
 
 [sub_resource type="Animation" id="Animation_oltm3"]
@@ -399,7 +452,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0, 0.25, 0.49999997, 0.75, 1),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1),
 "update": 1,
-"values": [ExtResource("8_h3w6u"), ExtResource("2_h3w6u"), ExtResource("8_h3w6u"), ExtResource("2_h3w6u"), ExtResource("8_h3w6u")]
+"values": [ExtResource("13_pi5ai"), ExtResource("14_nx7rl"), ExtResource("13_pi5ai"), ExtResource("14_nx7rl"), ExtResource("13_pi5ai")]
 }
 
 [sub_resource type="Animation" id="Animation_r4062"]
@@ -415,12 +468,23 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0, 0.25, 1, 1.25, 1.5),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1),
 "update": 1,
-"values": [ExtResource("4_hg4cn"), ExtResource("5_utpdg"), ExtResource("6_fqky2"), ExtResource("4_hg4cn"), ExtResource("2_bifba")]
+"values": [ExtResource("16_nx7rl"), ExtResource("17_1r7p8"), ExtResource("18_sxfe4"), ExtResource("16_nx7rl"), ExtResource("13_pi5ai")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("FrameData3/Jump:disabled")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.009708, 1.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [true, true, true]
 }
 
 [sub_resource type="Animation" id="Animation_wx7cq"]
 resource_name = "walk"
-length = 0.9
 loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -429,16 +493,45 @@ tracks/0/path = NodePath(".:texture")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.15, 0.3, 0.45, 0.6, 0.75, 0.9),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.15, 0.3, 0.45, 0.6, 0.75, 0.9, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
 "update": 1,
-"values": [ExtResource("7_hsjpj"), ExtResource("8_fh72n"), ExtResource("9_47fs5"), ExtResource("10_8lmsu"), ExtResource("11_nbjmh"), ExtResource("12_h3w6u"), ExtResource("7_hsjpj")]
+"values": [ExtResource("17_a5sh4"), ExtResource("18_1r7p8"), ExtResource("19_wx7cq"), ExtResource("20_pi5ai"), ExtResource("17_a5sh4"), ExtResource("18_1r7p8"), ExtResource("19_wx7cq"), ExtResource("20_pi5ai")]
+}
+
+[sub_resource type="Animation" id="Animation_ycb1i"]
+resource_name = "Damaged"
+length = 0.152
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.152),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [ExtResource("22_44d8o"), ExtResource("22_44d8o")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.1255867, 0.152),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -36.105), Vector2(-6.29, -36.105), Vector2(6, -36.105), Vector2(0, -36.105)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_8tls6"]
 _data = {
 &"A1": SubResource("Animation_8tls6"),
 &"B1": SubResource("Animation_h3w6u"),
+&"Damaged": SubResource("Animation_ycb1i"),
 &"RESET": SubResource("Animation_bifba"),
 &"S1": SubResource("Animation_nx7rl"),
 &"S2": SubResource("Animation_a5sh4"),
@@ -458,6 +551,8 @@ radius = 27.094357
 height = 140.91196
 
 [node name="Sprite2D" type="Sprite2D"]
+position = Vector2(0, -36.105)
+scale = Vector2(0.77, 0.77)
 texture = ExtResource("1_o4y6g")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." groups=["animationplayer"]]
@@ -477,6 +572,7 @@ metadata/_custom_type_script = "uid://cdra6accyalp7"
 [node name="A1" type="CollisionShape2D" parent="FrameData"]
 position = Vector2(76.00001, -53.000004)
 rotation = -1.8727168
+scale = Vector2(2, 1.952)
 shape = SubResource("CapsuleShape2D_8tls6")
 disabled = true
 debug_color = Color(0.90464115, 0.21376505, 0.55424064, 0.41960785)
@@ -491,6 +587,22 @@ metadata/_custom_type_script = "uid://cdra6accyalp7"
 [node name="B1" type="CollisionShape2D" parent="FrameData2"]
 position = Vector2(-22, 59)
 rotation = 0.24844813
+scale = Vector2(1.82, 1.82)
+shape = SubResource("CapsuleShape2D_w0he0")
+disabled = true
+debug_color = Color(0.9877388, 0, 0.31479833, 0.41960785)
+
+[node name="FrameData3" type="Area2D" parent="."]
+script = ExtResource("3_oltm3")
+damage = 4
+knockback_force = 1500
+knockup_force = 150
+metadata/_custom_type_script = "uid://cdra6accyalp7"
+
+[node name="Jump" type="CollisionShape2D" parent="FrameData3"]
+position = Vector2(84.415596, 158.57794)
+rotation = -0.5305801
+scale = Vector2(2.205, 1.935)
 shape = SubResource("CapsuleShape2D_w0he0")
 disabled = true
 debug_color = Color(0.9877388, 0, 0.31479833, 0.41960785)
@@ -522,6 +634,7 @@ script = ExtResource("3_oltm3")
 metadata/_custom_type_script = "uid://cdra6accyalp7"
 
 [node name="S3" type="CollisionShape2D" parent="FrameDataSpecial3"]
+visible = false
 position = Vector2(79.99999, 13.999996)
 rotation = 5.1745405
 shape = SubResource("CapsuleShape2D_w0he0")

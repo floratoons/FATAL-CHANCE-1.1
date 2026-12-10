@@ -1,15 +1,20 @@
-[gd_scene load_steps=83 format=3 uid="uid://b6gmefskwdvcf"]
+[gd_scene load_steps=99 format=3 uid="uid://b6gmefskwdvcf"]
 
 [ext_resource type="Texture2D" uid="uid://jwlwx7rg0qeo" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_idle_2.PNG" id="1_ydvvx"]
 [ext_resource type="Texture2D" uid="uid://c53uvr5lomt7n" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_idle_1.PNG" id="2_gluef"]
 [ext_resource type="Texture2D" uid="uid://b7bwmqlrbhr0o" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_walk_1.PNG" id="3_7jfvw"]
 [ext_resource type="Script" uid="uid://cdra6accyalp7" path="res://scripts/frame_data.gd" id="3_jyu70"]
 [ext_resource type="Texture2D" uid="uid://d28yr0po1x8u5" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_walk_2.PNG" id="4_b0o4h"]
+[ext_resource type="Texture2D" uid="uid://c2ilfmtn0vimk" path="res://assets/VFX/Flipbooks_FX/Kismet_LightSword_FX1.PNG" id="4_ci40w"]
 [ext_resource type="Texture2D" uid="uid://cynyur8cu32lx" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_jump_2.PNG" id="4_i41w0"]
 [ext_resource type="Texture2D" uid="uid://bkrvyn1vnvdxq" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_jump_3.PNG" id="5_1g15b"]
+[ext_resource type="Texture2D" uid="uid://bvu885ih0vduc" path="res://assets/VFX/Flipbooks_FX/Kismet_LightSword_FX2.PNG" id="5_5xawp"]
+[ext_resource type="Texture2D" uid="uid://cc7hojluajqnj" path="res://assets/VFX/Flipbooks_FX/Kismet_LightSword_FX3.PNG" id="6_d02bw"]
 [ext_resource type="Texture2D" uid="uid://b60x5w5tl2jah" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_special_1.PNG" id="7_8irgq"]
+[ext_resource type="Texture2D" uid="uid://qga8hkif4icr" path="res://assets/VFX/Flipbooks_FX/Kismet_LightSword_FX4.PNG" id="7_c0av1"]
 [ext_resource type="Texture2D" uid="uid://chq7clk2qvaqj" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_crouch_2.PNG" id="8_1g15b"]
 [ext_resource type="Texture2D" uid="uid://p2pj857xpqgn" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_special_2.PNG" id="8_4y7vv"]
+[ext_resource type="Texture2D" uid="uid://dxai1lylfn6et" path="res://assets/VFX/Flipbooks_FX/Kismet_LightSword_FX5.PNG" id="8_86772"]
 [ext_resource type="Texture2D" uid="uid://bl6lhwpva8nd4" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_special_3.PNG" id="9_82f4l"]
 [ext_resource type="Texture2D" uid="uid://bxqhripewd55" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_crouch_1.PNG" id="9_ssq2m"]
 [ext_resource type="Texture2D" uid="uid://yf15g67ifn85" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_stanceswitch_4.PNG" id="10_4bxig"]
@@ -21,16 +26,22 @@
 [ext_resource type="Texture2D" uid="uid://dears44k4gess" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_special_7.PNG" id="13_yfye5"]
 [ext_resource type="Texture2D" uid="uid://2semyvr4qhwy" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_special_8.PNG" id="14_hcm3i"]
 [ext_resource type="Texture2D" uid="uid://b5omcskl440gb" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_attack2_1.PNG" id="14_yc7xy"]
+[ext_resource type="Texture2D" uid="uid://u3iskycwc4xk" path="res://assets/VFX/Flipbooks_FX/Kismet_HeavySword_FX1.PNG" id="15_3k5f6"]
 [ext_resource type="Texture2D" uid="uid://bm6uevvh82o60" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_attack2_2.PNG" id="15_feflk"]
 [ext_resource type="Texture2D" uid="uid://ciu3kvtxubcyq" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_special_9.PNG" id="15_nuvgj"]
+[ext_resource type="Texture2D" uid="uid://bhp6jqmhhtrvs" path="res://assets/VFX/Flipbooks_FX/Kismet_HeavySword_FX2.PNG" id="16_rpu15"]
 [ext_resource type="Texture2D" uid="uid://betuj4mmstx7h" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_special_10.PNG" id="16_uk5bs"]
 [ext_resource type="Texture2D" uid="uid://dayt4t6l4yhos" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_attack2_3.PNG" id="16_xhxo4"]
 [ext_resource type="Texture2D" uid="uid://b6m401yrgg3kx" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_jump_1.PNG" id="17_feflk"]
 [ext_resource type="Texture2D" uid="uid://bebp35sinqvyf" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_special_11.PNG" id="17_jx6f7"]
+[ext_resource type="Texture2D" uid="uid://bo1cj2jcrk5el" path="res://assets/VFX/Flipbooks_FX/Kismet_HeavySword_FX3.PNG" id="17_vk3gj"]
 [ext_resource type="Texture2D" uid="uid://ddounjkvxfap0" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_damage_1.PNG" id="18_3hqsa"]
+[ext_resource type="Texture2D" uid="uid://dwa2nwnnds8ng" path="res://assets/VFX/Flipbooks_FX/Kismet_HeavySword_FX4.PNG" id="18_xasik"]
 [ext_resource type="Texture2D" uid="uid://cq25j1vim0fbe" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_special_12.PNG" id="18_y0y0d"]
 [ext_resource type="Texture2D" uid="uid://4n1sf63vnedj" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_roll_1.PNG" id="19_dv25o"]
 [ext_resource type="Texture2D" uid="uid://u0mubmwd3fff" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_special_13.PNG" id="19_vhvpg"]
+[ext_resource type="Texture2D" uid="uid://3fd8ggu2eh4d" path="res://assets/VFX/Flipbooks_FX/Kismet_HeavySword_FX5.PNG" id="19_xxjnx"]
+[ext_resource type="Texture2D" uid="uid://dtcv7nl6oj8nb" path="res://assets/VFX/Flipbooks_FX/Kismet_HeavySword_FX6.PNG" id="20_0q4gg"]
 [ext_resource type="Texture2D" uid="uid://bqhcy6gqaypfp" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_stanceswitch_1.PNG" id="20_b6e6e"]
 [ext_resource type="Texture2D" uid="uid://5kof3iih2ij8" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_roll_2.PNG" id="20_sw5pi"]
 [ext_resource type="Texture2D" uid="uid://gbt7jjo4xd23" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_roll_3.PNG" id="21_4fgxw"]
@@ -42,6 +53,11 @@
 [ext_resource type="Texture2D" uid="uid://bniseuk67mbsn" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_damage_whip_1.PNG" id="26_24knw"]
 [ext_resource type="Texture2D" uid="uid://bcdn8cdeo0ypk" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_idle_whip_1.PNG" id="27_gwi8g"]
 [ext_resource type="Texture2D" uid="uid://b4owgiami51b2" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_idle_whip_2.PNG" id="28_04dmp"]
+[ext_resource type="Texture2D" uid="uid://bbdgsf61ju5ro" path="res://assets/VFX/Flipbooks_FX/DamageR_FX1.PNG" id="37_p775d"]
+[ext_resource type="Texture2D" uid="uid://bv2ewg0s3fp0w" path="res://assets/VFX/Flipbooks_FX/DamageR_FX2.PNG" id="38_5ctma"]
+[ext_resource type="Texture2D" uid="uid://bso1q6wdsnyf8" path="res://assets/VFX/Flipbooks_FX/DamageR_FX3.PNG" id="39_4j42o"]
+[ext_resource type="Texture2D" uid="uid://chl52tigeiqp" path="res://assets/VFX/Flipbooks_FX/DamageR_FX4.PNG" id="40_4j0vm"]
+[ext_resource type="Texture2D" uid="uid://c2y00dnfboljt" path="res://assets/VFX/Flipbooks_FX/DamageR_FX5.PNG" id="41_xdtvh"]
 [ext_resource type="Texture2D" uid="uid://dmq4ssrmb1iur" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_jump_whip_1.PNG" id="42_rqqms"]
 [ext_resource type="Texture2D" uid="uid://crgme8u82s6nr" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_jump_whip_2.PNG" id="43_qmhfp"]
 [ext_resource type="Texture2D" uid="uid://b1wm7bcss601d" path="res://assets/Animation/Kismet/Kismet_Animations/Kismet_jump_whip_3.PNG" id="44_hapc8"]
@@ -119,6 +135,30 @@ tracks/4/keys = {
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [Vector2(0, 0), Vector2(0, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("VFX:texture")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.053939383, 0.09807161, 0.1998209, 0.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("4_ci40w"), ExtResource("5_5xawp"), ExtResource("6_d02bw"), ExtResource("7_c0av1"), ExtResource("8_86772")]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("VFX:offset")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-19.76, 0)]
 }
 
 [sub_resource type="Animation" id="Animation_5xawp"]
@@ -259,6 +299,30 @@ tracks/4/keys = {
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [Vector2(0, 0), Vector2(0, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("VFX:texture")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.13333334, 0.16666667, 0.2, 0.26666668, 0.33333334, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [null, ExtResource("15_3k5f6"), ExtResource("16_rpu15"), ExtResource("17_vk3gj"), ExtResource("18_xasik"), ExtResource("19_xxjnx"), ExtResource("20_0q4gg"), null]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("VFX:offset")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-1.04, -0.46)]
 }
 
 [sub_resource type="Animation" id="Animation_d02bw"]
@@ -458,6 +522,42 @@ tracks/9/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [true]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("VFX:texture")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [null]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = false
+tracks/11/path = NodePath("VFX:visible")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("VFX:offset")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-20, 0)]
 }
 
 [sub_resource type="Animation" id="Animation_4fgxw"]
@@ -741,6 +841,30 @@ tracks/2/keys = {
 "update": 0,
 "values": [Vector2(0, 0), Vector2(0, 0)]
 }
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("VFX:texture")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.041680433, 0.08458676, 0.12381541, 0.17039943),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("37_p775d"), ExtResource("38_5ctma"), ExtResource("39_4j42o"), ExtResource("40_4j0vm"), ExtResource("41_xdtvh")]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("VFX:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
 
 [sub_resource type="Animation" id="Animation_c312g"]
 resource_name = "damaged_whip"
@@ -808,6 +932,18 @@ tracks/1/keys = {
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [Vector2(0, 0), Vector2(0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("VFX:texture")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [null]
 }
 
 [sub_resource type="Animation" id="Animation_a8k37"]
@@ -1140,3 +1276,6 @@ position = Vector2(134, 133)
 rotation = -1.5707964
 shape = SubResource("CircleShape2D_rqqms")
 disabled = true
+
+[node name="VFX" type="Sprite2D" parent="."]
+offset = Vector2(-20, 0)
