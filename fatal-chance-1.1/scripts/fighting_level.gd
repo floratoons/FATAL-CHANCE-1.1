@@ -279,7 +279,10 @@ func check_for_slots():
 		p_2.can_use_slot = true
 		
 		#get shader set outline on
-		$CanvasLayer/Slots/Slotframe/AnimationPlayer.play("Slot_Active")
+		$Slotframe.material.get_shader_parameter("Thickness")
+		$Slotframe.material.set_shader_parameter("Thickness", 8.0)
+		#particles emit
+		#apply shake
 		
 		#soul_meter_animation_player.play("p2_meter_full")
 		#p_1.soul_meter.get("theme_overrides_styles/fill").bg_color = Color(1.0, 0.929, 0.0, 1.0)
@@ -289,7 +292,8 @@ func check_for_slots():
 		#p_2.soul_meter.get("theme_overrides_styles/fill").bg_color = Color(1.0, 0.929, 0.0, 1.0)
 		
 		#get shader set outline on
-		$CanvasLayer/Slots/Slotframe/AnimationPlayer.play("Slot_Active")
+		#particles emit
+		#apply shake
 	
 	#checking if slots have rolled
 	if p_1.slots_have_rolled == true:
@@ -298,7 +302,8 @@ func check_for_slots():
 		p_1.slots_have_rolled = false
 		
 		#get shader set outline off
-		$CanvasLayer/Slots/Slotframe/AnimationPlayer.play("Slot_Idle")
+		#particles emit
+		#stop shake
 		
 		#soul_meter_animation_player.stop()
 		#$CanvasLayer/SoulMeterFullP1.hide()
@@ -307,8 +312,9 @@ func check_for_slots():
 		p_2.can_use_slot = false
 		p_2.slots_have_rolled = false
 		
-		#get shader set outline 0ff
-		$CanvasLayer/Slots/Slotframe/AnimationPlayer.play("Slot_Idle")
+		#get shader set outline ff
+		#particles emit false
+		#stop shake
 		
 		#soul_meter_animation_player.stop()
 		#$CanvasLayer/SoulMeterFullP2.hide()
