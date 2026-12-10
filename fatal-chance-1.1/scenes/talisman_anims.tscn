@@ -1,4 +1,4 @@
-[gd_scene load_steps=53 format=3 uid="uid://dlnlhenpg4gon"]
+[gd_scene load_steps=66 format=3 uid="uid://dlnlhenpg4gon"]
 
 [ext_resource type="Texture2D" uid="uid://03whifljmk7l" path="res://assets/TalismanSpirtes/TalismanIdle_1.png" id="1_6ixgq"]
 [ext_resource type="Script" uid="uid://cdra6accyalp7" path="res://scripts/frame_data.gd" id="2_4qmw8"]
@@ -21,21 +21,34 @@
 [ext_resource type="Texture2D" uid="uid://dt2sjtoo38nbu" path="res://assets/Animation/Talisman/Talisman_Crouch_1.PNG" id="12_wptti"]
 [ext_resource type="Texture2D" uid="uid://ffs7liavmaxl" path="res://assets/Animation/Talisman/Talisman_HeavyAttack_7.PNG" id="13_i3bn4"]
 [ext_resource type="Texture2D" uid="uid://cia6fedlqa45k" path="res://assets/Animation/Talisman/Talisman_Idle_2.PNG" id="13_q123t"]
+[ext_resource type="Texture2D" uid="uid://ch15li8u8eby5" path="res://assets/Animation/Talisman/Talisman_Special_1.PNG" id="14_gcus8"]
 [ext_resource type="Texture2D" uid="uid://c7g3glfb5gat0" path="res://assets/Animation/Talisman/Talisman_Jump_1.PNG" id="15_vp0ee"]
+[ext_resource type="Texture2D" uid="uid://b6d4cslb6gbdf" path="res://assets/Animation/Talisman/Talisman_Special_2.PNG" id="15_vvcmt"]
 [ext_resource type="Texture2D" uid="uid://c18i2cceahmnv" path="res://assets/Animation/Talisman/Talisman_Jump_2.PNG" id="16_12kh1"]
+[ext_resource type="Texture2D" uid="uid://dslybpregd0rt" path="res://assets/Animation/Talisman/Talisman_Special_3.PNG" id="16_085qu"]
+[ext_resource type="Texture2D" uid="uid://bepfj4c7nwgg3" path="res://assets/Animation/Talisman/Talisman_Special_4.PNG" id="17_7vhqc"]
 [ext_resource type="Texture2D" uid="uid://b468spigb2en1" path="res://assets/Animation/Talisman/Talisman_Jump_3.PNG" id="17_hypr1"]
 [ext_resource type="Texture2D" uid="uid://cce38xca2aclm" path="res://assets/TalismanSpirtes/TalismanSpecial_1.png" id="18_dmrfo"]
+[ext_resource type="Texture2D" uid="uid://biqkb4cg8qktj" path="res://assets/Animation/Talisman/Talisman_Special_5.PNG" id="18_j244h"]
 [ext_resource type="Texture2D" uid="uid://delxbngc0ievo" path="res://assets/Animation/Talisman/Talisman_Walk_1.PNG" id="18_r723k"]
 [ext_resource type="Texture2D" uid="uid://cspnm2hktmxjn" path="res://assets/TalismanSpirtes/TalismanSpecial_2.png" id="19_b0amj"]
+[ext_resource type="Texture2D" uid="uid://cusxaqe5ve372" path="res://assets/Animation/Talisman/Talisman_Special_6.PNG" id="19_tgd34"]
 [ext_resource type="Texture2D" uid="uid://dis7i6bgke8jw" path="res://assets/Animation/Talisman/Talisman_Walk_2.PNG" id="19_vwbci"]
 [ext_resource type="Texture2D" uid="uid://bxijvkun7bwxm" path="res://assets/Animation/Talisman/Talisman_Walk_3.PNG" id="20_q6srr"]
 [ext_resource type="Texture2D" uid="uid://k0eepk2ceg13" path="res://assets/TalismanSpirtes/TalismanSpecial_3.png" id="20_q123t"]
+[ext_resource type="Texture2D" uid="uid://bccd4j3kjqcov" path="res://assets/Animation/Talisman/Talisman_Special_7.PNG" id="20_rgshx"]
+[ext_resource type="Texture2D" uid="uid://6n51bs23psiw" path="res://assets/Animation/Talisman/Talisman_Special_8.PNG" id="21_def3u"]
 [ext_resource type="Texture2D" uid="uid://chfx528bpntot" path="res://assets/Animation/Talisman/Talisman_Walk_4.PNG" id="21_epeea"]
 [ext_resource type="Texture2D" uid="uid://t0mxip3k0wjw" path="res://assets/TalismanSpirtes/TalismanSpecial_4.png" id="21_lg1t4"]
+[ext_resource type="Texture2D" uid="uid://bnxa6s0xv2s2c" path="res://assets/Animation/Talisman/Talisman_Special_9.PNG" id="22_lutqy"]
 [ext_resource type="Texture2D" uid="uid://bfxml00htj2pn" path="res://assets/Animation/Talisman/Talisman_Walk_5.PNG" id="22_u6i2u"]
+[ext_resource type="Texture2D" uid="uid://rywl8o1ci8x7" path="res://assets/Animation/Talisman/Talisman_Special_10.PNG" id="23_a5gyr"]
 [ext_resource type="Texture2D" uid="uid://b611ywk552qb1" path="res://assets/Animation/Talisman/Talisman_Walk_6.PNG" id="23_k21kl"]
 [ext_resource type="Texture2D" uid="uid://d1bf0fmyqqdue" path="res://assets/Animation/Talisman/Talisman_Walk_7.PNG" id="24_gdnt6"]
+[ext_resource type="Texture2D" uid="uid://bmnf2qv0mxawn" path="res://assets/Animation/Talisman/Talisman_Special_11.PNG" id="24_s03gp"]
+[ext_resource type="Texture2D" uid="uid://bo2wq8ffoxffp" path="res://assets/Animation/Talisman/Talisman_Special_12.PNG" id="25_3ovqk"]
 [ext_resource type="Texture2D" uid="uid://21h1w5h027f2" path="res://assets/Animation/Talisman/Talisman_Walk_8.PNG" id="25_5sv67"]
+[ext_resource type="Texture2D" uid="uid://bfqd15fcgj2i5" path="res://assets/Animation/Talisman/Talisman_Special_13.PNG" id="26_p0b0j"]
 [ext_resource type="Texture2D" uid="uid://dcbk8m1id68x8" path="res://assets/Animation/Talisman/Talisman_Walk_9.PNG" id="26_ywryn"]
 
 [sub_resource type="Animation" id="Animation_t3joe"]
@@ -242,50 +255,38 @@ tracks/7/keys = {
 tracks/8/type = "value"
 tracks/8/imported = false
 tracks/8/enabled = true
-tracks/8/path = NodePath("FrameDataSpecial1/S1:position")
+tracks/8/path = NodePath("FrameDataSpecial1/S2:disabled")
 tracks/8/interp = 1
 tracks/8/loop_wrap = true
 tracks/8/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(27.000004, 4.999996)]
+"update": 1,
+"values": [true]
 }
 tracks/9/type = "value"
 tracks/9/imported = false
 tracks/9/enabled = true
-tracks/9/path = NodePath("FrameDataSpecial1/S1:rotation")
+tracks/9/path = NodePath("FrameDataSpecial1/S2:position")
 tracks/9/interp = 1
 tracks/9/loop_wrap = true
 tracks/9/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [1.4244192]
+"values": [Vector2(128, -75)]
 }
 tracks/10/type = "value"
 tracks/10/imported = false
 tracks/10/enabled = true
-tracks/10/path = NodePath("FrameDataSpecial1/S1:disabled")
+tracks/10/path = NodePath("FrameDataSpecial1/S2:scale")
 tracks/10/interp = 1
 tracks/10/loop_wrap = true
 tracks/10/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [true]
-}
-tracks/11/type = "value"
-tracks/11/imported = false
-tracks/11/enabled = true
-tracks/11/path = NodePath("FrameDataSpecial1/S2:disabled")
-tracks/11/interp = 1
-tracks/11/loop_wrap = true
-tracks/11/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [true]
+"update": 0,
+"values": [Vector2(1, 1)]
 }
 
 [sub_resource type="Animation" id="Animation_ggnq4"]
@@ -294,74 +295,50 @@ length = 1.6
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("FrameDataSpecial1/S1:disabled")
+tracks/0/path = NodePath(".:texture")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.1, 1.35),
-"transitions": PackedFloat32Array(1, 1, 1),
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.8, 0.96666664, 1.2, 1.3666667, 1.5333333, 1.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 1,
-"values": [true, false, true]
+"values": [ExtResource("14_gcus8"), ExtResource("15_vvcmt"), ExtResource("16_085qu"), ExtResource("17_7vhqc"), ExtResource("18_j244h"), ExtResource("19_tgd34"), ExtResource("20_rgshx"), ExtResource("21_def3u"), ExtResource("22_lutqy"), ExtResource("23_a5gyr"), ExtResource("24_s03gp"), ExtResource("25_3ovqk"), ExtResource("26_p0b0j")]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath(".:texture")
+tracks/1/path = NodePath("FrameDataSpecial1/S2:disabled")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 1, 1.1, 1.2, 1.25, 1.3, 1.35, 1.4),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0.53333336, 1.4),
+"transitions": PackedFloat32Array(1, 1),
 "update": 1,
-"values": [ExtResource("1_6ixgq"), ExtResource("2_c4inl"), ExtResource("3_ygeq3"), ExtResource("4_frm2m"), ExtResource("5_4w1u1"), ExtResource("18_dmrfo"), ExtResource("19_b0amj"), ExtResource("20_q123t"), ExtResource("21_lg1t4"), ExtResource("20_q123t"), ExtResource("19_b0amj"), ExtResource("18_dmrfo"), ExtResource("5_4w1u1"), ExtResource("4_frm2m"), ExtResource("3_ygeq3"), ExtResource("1_6ixgq")]
+"values": [false, true]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath(".:offset")
+tracks/2/path = NodePath("FrameDataSpecial1/S2:position")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(0, 0.19, 0.2, 0.3, 1.35, 1.4),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0.54188335, 0.6333333, 1.2233075),
+"transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [Vector2(0, 0), Vector2(0, 0), Vector2(20, 0), Vector2(70, 0), Vector2(20, 0), Vector2(0, 0)]
+"values": [Vector2(128, -75), Vector2(227.925, 133.64), Vector2(191.255, 150.43)]
 }
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("FrameDataSpecial1/S1:position")
+tracks/3/path = NodePath("FrameDataSpecial1/S2:scale")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 1.1, 1.2, 1.3),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0.54188335, 0.6333333, 0.9442259, 1.1767939, 1.2233075),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
 "update": 0,
-"values": [Vector2(48, -31.000004), Vector2(27.000004, 4.999996), Vector2(27.000004, 4.999996), Vector2(94, -5.000001), Vector2(133, -7.999999), Vector2(89.000015, -8.000002), Vector2(89.000015, -8.000002), Vector2(44, 0)]
-}
-tracks/4/type = "value"
-tracks/4/imported = false
-tracks/4/enabled = true
-tracks/4/path = NodePath("FrameDataSpecial1/S1:rotation")
-tracks/4/interp = 1
-tracks/4/loop_wrap = true
-tracks/4/keys = {
-"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 1.1, 1.2, 1.3),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
-"update": 0,
-"values": [0.7896011, 1.4244192, 1.4067339, 1.4067339, 1.4067339, 1.4067339, 1.4067339, 1.4067339]
-}
-tracks/5/type = "value"
-tracks/5/imported = false
-tracks/5/enabled = true
-tracks/5/path = NodePath("FrameDataSpecial1/S2:disabled")
-tracks/5/interp = 1
-tracks/5/loop_wrap = true
-tracks/5/keys = {
-"times": PackedFloat32Array(0.79, 0.8, 1),
-"transitions": PackedFloat32Array(1, 1, 1),
-"update": 1,
-"values": [true, false, true]
+"values": [Vector2(1, 1), Vector2(1, 1), Vector2(1.535, 1.535), Vector2(1.535, 1.535), Vector2(0.22, 0.22)]
 }
 
 [sub_resource type="Animation" id="Animation_dmrfo"]
@@ -651,8 +628,8 @@ script = ExtResource("2_4qmw8")
 metadata/_custom_type_script = "uid://cdra6accyalp7"
 
 [node name="S1" type="CollisionShape2D" parent="FrameDataSpecial1"]
-position = Vector2(27.000004, 4.999996)
-rotation = 1.4244192
+position = Vector2(48, -31.000004)
+rotation = 0.7896011
 shape = SubResource("CapsuleShape2D_wptti")
 disabled = true
 debug_color = Color(0.37424293, 0.61492074, 7.70092e-07, 0.41960785)
