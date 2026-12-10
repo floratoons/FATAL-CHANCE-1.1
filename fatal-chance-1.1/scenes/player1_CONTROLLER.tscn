@@ -76,6 +76,9 @@ position = Vector2(507, 26)
 [node name="TextMarker" type="Marker2D" parent="CanvasLayer"]
 position = Vector2(466, 516)
 
+[node name="CharacterMeterMarker" type="Marker2D" parent="CanvasLayer"]
+position = Vector2(924, 850)
+
 [node name="p_2ComboTimer" type="Timer" parent="."]
 
 [connection signal="body_entered" from="pushbox" to="pushbox" method="_on_body_entered"]

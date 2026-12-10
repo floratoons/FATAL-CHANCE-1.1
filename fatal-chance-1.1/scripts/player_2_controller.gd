@@ -14,12 +14,16 @@ var special_attack
 var anathema_stocks = preload("res://scenes/UI/AnathemaStocks.tscn")
 var talisman_stocks = preload("res://scenes/UI/TalismanStocks.tscn")
 
+var kismet_meter = preload("res://scenes/UI/KismetMeter.tscn")
+
 var anathema_reel = preload("res://assets/prototype_reel.png")
 var talisman_reel = preload("res://assets/talisman_reel.png")
 var kismet_reel = preload("res://assets/MainFightUI/simple_slot.png")
 
 var stocks
 @onready var stock_marker = $CanvasLayer/StockMarker
+var char_meter
+@onready var char_meter_marker = $CanvasLayer/CharacterMeterMarker
 var lives_lost = 0
 
 @onready var text_marker = $CanvasLayer/TextMarker
@@ -30,6 +34,7 @@ var round_text = preload("res://scenes/UI/RoundText.tscn")
 var slot_machine
 var can_use_slot = false
 var slots_have_rolled = false
+var can_use_form = false
 
 @export var health: int = 100
 @export var p_2_current_health: int
@@ -130,14 +135,8 @@ func _physics_process(delta: float) -> void:
 	dash()
 
 	if GlobalData.p2_character == "Kismet":
-		if Input.is_action_just_pressed("C_p2") and not jumping and kismet_form == true and can_special1 == false:
-			attacking = true
-			animation_player.play("StanceSwitch2") 
-			kismet_form = false
-		elif Input.is_action_just_pressed("C_p2") and not jumping and kismet_form == false and can_special1 == false:
-			attacking = true
-			animation_player.play("StanceSwitch1") 
-			kismet_form = true
+		if char_meter.can_deplete == true and Input.is_action_just_pressed("C_p1") and not jumping and kismet_form == false and can_special1 == false:
+			char_meter.meter_active()
 			attack_timer(.75)
 
 #attack inputs
@@ -409,7 +408,9 @@ func insert_player_stocks():
 		stocks = talisman_stocks.instantiate()
 	if GlobalData.p2_character == "Kismet":
 		stocks = anathema_stocks.instantiate()
-	
+		char_meter = kismet_meter.instantiate()
+		char_meter_marker.add_child(char_meter)
+		
 	stock_marker.add_child(stocks)
 
 func send_damage(amount: int) -> void:
@@ -428,6 +429,8 @@ func send_damage(amount: int) -> void:
 		Log.print(str(amount))
 		#var soul_tween = get_tree().create_tween()
 		soul_meter.value += amount * 2.5
+		if GlobalData.p2_character == "Kismet":
+			char_meter.meter.value += 10
 		#soul_tween.tween_property(soul_meter, "value", amount * 2.5, 0.5)
 		hits_in_a_row += 1
 		if hits_in_a_row == 2:

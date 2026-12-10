@@ -1,7 +1,7 @@
 extends Control
 
 @onready var meter = $MeterTexture
-var can_deplete = false
+@export var can_deplete = false
 var is_depleting = false
 var deplete_amt = 6.5
 @onready var timer = $Timer
@@ -29,14 +29,14 @@ func _process(delta: float) -> void:
 	pass
 	
 	#this function here is for the sake of testing - change or take out if input will be controlled through the player script
-	if Input.is_action_just_pressed("C_p1"):
-		meter_active()
+	#if Input.is_action_just_pressed("C_p1"):
+		#meter_active()
 			#if timer.wait_time > 0:
 				#value -= deplete_amt
 			#if value <= 0:
 				#timer.stop()
 				#print("depleted"
-	
+
 func meter_active():
 	if can_deplete == true:
 		#need to figure out how to make the meter deplete per second; possibly would need another timer but hopefully no. 

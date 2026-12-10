@@ -76,6 +76,9 @@ scale = Vector2(-1, 1)
 [node name="TextMarker" type="Marker2D" parent="CanvasLayer"]
 position = Vector2(466, 516)
 
+[node name="CharacterMeterMarker" type="Marker2D" parent="CanvasLayer"]
+position = Vector2(52, 850)
+
 [node name="p_1ComboTimer" type="Timer" parent="."]
 
 [connection signal="body_entered" from="Pushbox" to="Pushbox" method="_on_body_entered"]
