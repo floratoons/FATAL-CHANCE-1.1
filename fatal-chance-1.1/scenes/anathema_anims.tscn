@@ -1,4 +1,4 @@
-[gd_scene load_steps=50 format=3 uid="uid://b1wj4xrgyncn4"]
+[gd_scene load_steps=67 format=3 uid="uid://b1wj4xrgyncn4"]
 
 [ext_resource type="Texture2D" uid="uid://og3ed0o23si2" path="res://assets/AnathemaSprites/anathema_anim_idleidle.png" id="1_o4y6g"]
 [ext_resource type="Texture2D" uid="uid://dllcpmwup6gfv" path="res://assets/Animation/Anathema/Anathema_LightAttack_1.PNG" id="2_nx7rl"]
@@ -6,11 +6,16 @@
 [ext_resource type="Script" uid="uid://cdra6accyalp7" path="res://scripts/frame_data.gd" id="3_oltm3"]
 [ext_resource type="Texture2D" uid="uid://dgptbayf527x5" path="res://assets/Animation/Anathema/Anathema_LightAttack_3.PNG" id="4_1r7p8"]
 [ext_resource type="Texture2D" uid="uid://dbiued2oal8qj" path="res://assets/Animation/Anathema/Anathema_LightAttack_4.PNG" id="5_sxfe4"]
+[ext_resource type="Texture2D" uid="uid://bdfgkh1blxb3e" path="res://assets/VFX/Flipbooks_FX/Anathema_Light_FX1.PNG" id="6_ct6ne"]
 [ext_resource type="Texture2D" uid="uid://byi5a0r7n4kl5" path="res://assets/Animation/Anathema/Anathema_HeavyAttack_1.PNG" id="6_tr846"]
+[ext_resource type="Texture2D" uid="uid://c0mn77rsoq63" path="res://assets/VFX/Flipbooks_FX/Anathema_Light_FX2.PNG" id="7_5rfbp"]
 [ext_resource type="Texture2D" uid="uid://bhcr2pxkx8vx3" path="res://assets/Animation/Anathema/Anathema_HeavyAttack_2.PNG" id="7_pqelk"]
 [ext_resource type="Texture2D" uid="uid://rbowj4lg8cum" path="res://assets/Animation/Anathema/Anathema_HeavyAttack_3.PNG" id="8_6wb0p"]
+[ext_resource type="Texture2D" uid="uid://bqoqrq3khcl8h" path="res://assets/VFX/Flipbooks_FX/Anathema_Light_FX5.PNG" id="8_g4ate"]
 [ext_resource type="Texture2D" uid="uid://b4cvdi4m3y61p" path="res://assets/Animation/Anathema/Anathema_HeavyAttack_4.PNG" id="9_p3o44"]
+[ext_resource type="Texture2D" uid="uid://dffkngn3vxjt6" path="res://assets/VFX/Flipbooks_FX/Anathema_Light_FX10.PNG" id="9_rhye3"]
 [ext_resource type="Texture2D" uid="uid://bw1hiu6qn648n" path="res://assets/Animation/Anathema/Anathema_HeavyAttack_5.PNG" id="10_jg0ug"]
+[ext_resource type="Texture2D" uid="uid://q64udge8je3v" path="res://assets/VFX/Flipbooks_FX/Anathema_Light_FX11.PNG" id="10_xnl42"]
 [ext_resource type="Texture2D" uid="uid://tf7mquywvkqo" path="res://assets/Animation/Anathema/Anathema_HeavyAttack_6.PNG" id="11_8hd6s"]
 [ext_resource type="Texture2D" uid="uid://bxgqxvvcmfnsi" path="res://assets/Animation/Anathema/Anathema_Crouch_1.PNG" id="12_a5sh4"]
 [ext_resource type="Texture2D" uid="uid://bcbordoauwhda" path="res://assets/Animation/Anathema/Anathema_Crouch_2.PNG" id="13_1r7p8"]
@@ -22,19 +27,31 @@
 [ext_resource type="Texture2D" uid="uid://btsqejg4201b5" path="res://assets/Animation/Anathema/Anathema_Jump_1.PNG" id="16_nx7rl"]
 [ext_resource type="Texture2D" uid="uid://dx53aa6p2p5j6" path="res://assets/Animation/Anathema/Anathema_Special_4.PNG" id="16_x2hgd"]
 [ext_resource type="Texture2D" uid="uid://cqchna4b1qrba" path="res://assets/Animation/Anathema/Anathema_Jump_2.PNG" id="17_1r7p8"]
+[ext_resource type="Texture2D" uid="uid://bx4vclf4sji01" path="res://assets/VFX/Flipbooks_FX/Anathema_HeavySword_FX1.PNG" id="17_02dri"]
 [ext_resource type="Texture2D" uid="uid://dpxxmuq0n8i2v" path="res://assets/Animation/Anathema/Anathema_Walk_1.PNG" id="17_a5sh4"]
 [ext_resource type="Texture2D" uid="uid://6b0sxuksw5et" path="res://assets/Animation/Anathema/Anathema_Special_5.PNG" id="17_uvogb"]
 [ext_resource type="Texture2D" uid="uid://b8tsw7h6wciuc" path="res://assets/Animation/Anathema/Anathema_Walk_2.PNG" id="18_1r7p8"]
+[ext_resource type="Texture2D" uid="uid://dr0i6o5k045nc" path="res://assets/VFX/Flipbooks_FX/Anathema_HeavySword_FX2.PNG" id="18_43n4q"]
 [ext_resource type="Texture2D" uid="uid://gjk2wsi2xwcj" path="res://assets/Animation/Anathema/Anathema_Special_6.PNG" id="18_ct6ne"]
 [ext_resource type="Texture2D" uid="uid://gtwl17qj6jd1" path="res://assets/Animation/Anathema/Anathema_Jump_3.PNG" id="18_sxfe4"]
 [ext_resource type="Texture2D" uid="uid://dot7pxrf4nfst" path="res://assets/Animation/Anathema/Anathema_Special_7.PNG" id="19_5rfbp"]
+[ext_resource type="Texture2D" uid="uid://c6p168mll87s5" path="res://assets/VFX/Flipbooks_FX/Anathema_HeavySword_FX3.PNG" id="19_of681"]
 [ext_resource type="Texture2D" uid="uid://dkfhyfg14lbcq" path="res://assets/Animation/Anathema/Anathema_Walk_3.PNG" id="19_wx7cq"]
 [ext_resource type="Texture2D" uid="uid://dt14munbhd4lo" path="res://assets/Animation/Anathema/Anathema_Special_8.PNG" id="20_g4ate"]
+[ext_resource type="Texture2D" uid="uid://b4i7ochiotuup" path="res://assets/VFX/Flipbooks_FX/Anathema_HeavySword_FX4.PNG" id="20_g6rfq"]
 [ext_resource type="Texture2D" uid="uid://obe6c4apm7b0" path="res://assets/Animation/Anathema/Anathema_Walk_4.PNG" id="20_pi5ai"]
+[ext_resource type="Texture2D" uid="uid://b86sw4rgmqgr4" path="res://assets/VFX/Flipbooks_FX/Anathema_HeavySword_FX5.PNG" id="21_0ds3x"]
 [ext_resource type="Texture2D" uid="uid://cy10mrsmd1iwi" path="res://assets/Animation/Anathema/Anathema_Special_9.PNG" id="21_rhye3"]
-[ext_resource type="Texture2D" uid="uid://b2g4vy0cbnl8b" path="res://assets/Animation/Anathema/Anathema_Damaged.PNG" id="22_44d8o"]
+[ext_resource type="Texture2D" uid="uid://bc46co1ol6s" path="res://assets/VFX/Flipbooks_FX/Anathema_HeavySword_FX6.PNG" id="22_v28yw"]
 [ext_resource type="Texture2D" uid="uid://bpcgjo51niwie" path="res://assets/Animation/Anathema/Anathema_Special_10.PNG" id="22_xnl42"]
+[ext_resource type="Texture2D" uid="uid://d3v6itr16o0j7" path="res://assets/VFX/Flipbooks_FX/Anathema_HeavySword_FX7.PNG" id="23_ahega"]
 [ext_resource type="Texture2D" uid="uid://cx2llqk1ibu4b" path="res://assets/Animation/Anathema/Anathema_Special_11.PNG" id="23_dxjmh"]
+[ext_resource type="Texture2D" uid="uid://ci8op5636lxqq" path="res://assets/VFX/Flipbooks_FX/Anathema_HeavySword_FX8.PNG" id="24_5ifbj"]
+[ext_resource type="Texture2D" uid="uid://dm78i0g2nrpwe" path="res://assets/VFX/Flipbooks_FX/Anathema_HeavySword_FX9.PNG" id="25_hsnjh"]
+[ext_resource type="Texture2D" uid="uid://g2pdl4f7cmvi" path="res://assets/VFX/Flipbooks_FX/Anathema_HeavySword_FX10.PNG" id="26_rhe0e"]
+[ext_resource type="Texture2D" uid="uid://cftwqkar0p78b" path="res://assets/VFX/Flipbooks_FX/Anathema_HeavySword_FX11.PNG" id="27_ecvq8"]
+[ext_resource type="Texture2D" uid="uid://demcb12ra4a1u" path="res://assets/Animation/Anathema/Anathema_Damaged_1.PNG" id="28_43n4q"]
+[ext_resource type="Texture2D" uid="uid://dlddv3lfid5vh" path="res://assets/Animation/Anathema/Anathema_Damaged_2.PNG" id="29_of681"]
 
 [sub_resource type="Animation" id="Animation_8tls6"]
 resource_name = "A1"
@@ -86,6 +103,30 @@ tracks/3/keys = {
 "transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
 "values": [-1.005309649148734, -1.8727168, -1.5725416560468912, -1.3293104]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("FX:texture")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.09, 0.13333334, 0.18735017, 0.40106815, 0.46666667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("6_ct6ne"), ExtResource("7_5rfbp"), ExtResource("8_g4ate"), ExtResource("9_rhye3"), ExtResource("10_xnl42")]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("FX:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
 }
 
 [sub_resource type="Animation" id="Animation_h3w6u"]
@@ -150,6 +191,30 @@ tracks/4/keys = {
 "update": 0,
 "values": [Vector2(1.82, 1.82), Vector2(1.82, 1.82), Vector2(3.58, 3.58), Vector2(1.82, 1.82)]
 }
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("FX:texture")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0.16666667, 0.26666668, 0.33333334, 0.4, 0.46666667, 0.53333336, 0.6, 0.6666667, 0.73333335, 0.7848123, 0.8326991),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("17_02dri"), ExtResource("18_43n4q"), ExtResource("19_of681"), ExtResource("20_g6rfq"), ExtResource("21_0ds3x"), ExtResource("22_v28yw"), ExtResource("23_ahega"), ExtResource("24_5ifbj"), ExtResource("25_hsnjh"), ExtResource("26_rhe0e"), ExtResource("27_ecvq8")]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("FX:visible")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.19952855, 0.93379354),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
 
 [sub_resource type="Animation" id="Animation_ycb1i"]
 resource_name = "Damaged"
@@ -164,7 +229,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0, 0.152),
 "transitions": PackedFloat32Array(1, 1),
 "update": 1,
-"values": [ExtResource("22_44d8o"), ExtResource("22_44d8o")]
+"values": [ExtResource("28_43n4q"), ExtResource("29_of681")]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -313,6 +378,30 @@ tracks/10/keys = {
 "update": 0,
 "values": [Vector2(2.235, 2.235)]
 }
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("FX:texture")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [null]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("FX:visible")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
 
 [sub_resource type="Animation" id="Animation_nx7rl"]
 resource_name = "S1"
@@ -363,7 +452,7 @@ tracks/3/keys = {
 "times": PackedFloat32Array(0, 0.28140724, 0.7860797, 0.9, 0.96666664, 1.0279504, 1.2907522, 1.3574188, 1.4187026),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 0,
-"values": [-0.4729842272904637, -0.4729842272904637, -0.4729842272904637, -1.033234917180643, -0.48345620280242907, -1.8081611050661257, -1.033234917180643, -0.48345620280242907, -1.8081611050661257]
+"values": [-0.4729842272904637, -0.4729842272904637, -0.4729842272904637, -1.033234917180643, -0.483456202802429, -1.8081611050661257, -1.033234917180643, -0.483456202802429, -1.8081611050661257]
 }
 tracks/4/type = "value"
 tracks/4/imported = false
@@ -670,3 +759,5 @@ rotation = 5.1745405
 shape = SubResource("CapsuleShape2D_w0he0")
 disabled = true
 debug_color = Color(0.9877388, 0, 0.31479833, 0.41960785)
+
+[node name="FX" type="Sprite2D" parent="."]
